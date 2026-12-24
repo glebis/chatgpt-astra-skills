@@ -2,13 +2,29 @@
 
 [![Check skills](https://github.com/glebis/chatgpt-astra-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/glebis/chatgpt-astra-skills/actions/workflows/ci.yml) · [MIT](LICENSE)
 
-Compare design directions or turn a log of your year into a graphic. Each skill includes instructions you can use in chat. The collection also includes a local reference board and an offline chart viewer.
+I create and test these skills primarily with ChatGPT Astra. I’m continually amazed by how much Astra can do with very little guidance.
+
+I write a skill when I find myself asking for the same kind of care twice. If I’m comparing two designs, I want to see them at the same size, with the same content. If I’m counting days spent on a project, three notes from Tuesday should still count as one day. Writing those checks down makes the process reproducible and helps me hold each new result to the same standard.
+
+Some of these skills may already work with other agents. My goal is to make the whole collection work with any agent.
+
+## Skills
 
 | Skill | Try it |
 | --- | --- |
 | [Art direction](skills/art-direction/SKILL.md) | Find three different ways to make the first date visible. Keep my type, show references first and let me mix elements. |
 | [Year traces](skills/year-traces/SKILL.md) | Count distinct working days in this [fictional log](templates/topics/example.csv). Show how you handled repeated dates. |
 | [Year graphics](skills/year-graphics/SKILL.md) | Turn those counts into a graphic. Compare it with the [six examples](skills/year-graphics/references/designs.md) or try the [offline viewer](skills/year-graphics/assets/year.html). |
+
+## Two views of the same year
+
+**How many different things did I work on?** Each petal represents one topic in a fictional activity log. April stands out with nine topics.
+
+![Twelve monthly flowers. April has nine petals and August has two.](skills/year-graphics/assets/01-flowers.svg)
+
+**Which projects did I keep coming back to?** The flowers can’t tell you that. Count the distinct days for each topic and you can see that Course and Book appear in every month, while Website appears on just one day in April.
+
+![Monthly counts of distinct days for nine topics. Course and Book have entries in all twelve months.](skills/year-graphics/assets/02-topics.svg)
 
 ## Start in ChatGPT
 
