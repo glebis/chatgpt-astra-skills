@@ -12,6 +12,7 @@ Some of these skills may already work with other agents. My goal is to make the 
 
 | Skill | Try it |
 | --- | --- |
+| [Task start](skills/task-start/SKILL.md) | Prepare a [fictional handoff](skills/task-start/references/handoff.md) for Codex. Show what was verified and what the next agent should test. Keep it in chat. |
 | [Art direction](skills/art-direction/SKILL.md) | Find three different ways to make the first date visible. Keep my type, show references first and let me mix elements. |
 | [Year traces](skills/year-traces/SKILL.md) | Count distinct working days in this [fictional log](templates/topics/example.csv). Show how you handled repeated dates. |
 | [Year graphics](skills/year-graphics/SKILL.md) | Turn those counts into a graphic. Compare it with the [six examples](skills/year-graphics/references/designs.md) or try the [offline viewer](skills/year-graphics/assets/year.html). |
@@ -53,6 +54,8 @@ python3 -m unittest discover -s tests
 For the sample log, Book has three March entries on two distinct dates. A graphic that shows three working days fails the check.
 
 ## Sources
+
+Task start adapts Gleb Kalinin’s task planning and handoff workflow for use across agents.
 
 Art direction adapts Gleb Kalinin’s Humane Agentic Design at 0ff3816. The board and colour studies are bundled with local project storage. The research protocol and optional peer review are specific to this edition. Year traces, year graphics and the fictional CSV come from [Astra Visualisation Workshop](https://github.com/glebis/astra-visualisation-workshop). MIT license.
 
