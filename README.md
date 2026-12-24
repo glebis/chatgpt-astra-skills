@@ -22,7 +22,7 @@ Some of these skills may already work with other agents. My goal is to make the 
 
 ![Twelve monthly flowers. April has nine petals and August has two.](skills/year-graphics/assets/01-flowers.svg)
 
-**Which projects did I keep coming back to?** The flowers can’t tell you that. Count the distinct days for each topic and you can see that Course and Book appear in every month, while Website appears on just one day in April.
+**Which projects did I keep coming back to?** The flowers can’t tell you that. Count the distinct days for each topic and you can see that Course and Book appear in every month, while Website appears only in April, on three distinct days.
 
 ![Monthly counts of distinct days for nine topics. Course and Book have entries in all twelve months.](skills/year-graphics/assets/02-topics.svg)
 
