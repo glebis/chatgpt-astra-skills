@@ -38,4 +38,6 @@ Export H.264 MP4 with fast start and yuv420p, WebVTT and an editable timeline. C
 
 ## Example
 
+Prefer [the original recording renderer](examples/branches-paths-v4.cjs) with `branches-paths.mp4` at 1920 × 1080 and 30 fps. Use Node 20+, Sharp, FFmpeg and ffprobe. Run `node branches-paths-v4.cjs Pair` in the source directory, review the export, then run `node branches-paths-v4.cjs Focus Closeup`. Retain the source and frame map alongside the deliverables so a restart or missing intermediate export does not require guessing cuts. Keep the two renderer outputs in separate directories.
+
 Use [the Branches recut](examples/branches-v4.cjs) only with the matching 30 fps v3 exports. It assembles the three formats from shared Focus and Closeup footage. Run Pair first. Inspect the render before producing the remaining formats. The example uses fixed crop coordinates specific to those recordings. Recalibrate them for new footage.
