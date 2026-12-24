@@ -1,0 +1,11 @@
+.design/
+__pycache__/
+.DS_Store
+*.pyc
+.env
+.env.*
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.aiff
+*.log
