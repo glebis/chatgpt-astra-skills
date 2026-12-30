@@ -18,6 +18,7 @@ By [Gleb Kalinin](https://glebkalinin.com/) · [Work with me](https://glebkalini
 | [Art direction](skills/art-direction/SKILL.md) | Find three different ways to make the first date visible. Keep my type, show references first and let me mix elements. |
 | [Year traces](skills/year-traces/SKILL.md) | Count distinct working days in this [fictional log](templates/topics/example.csv). Show how you handled repeated dates. |
 | [Year graphics](skills/year-graphics/SKILL.md) | Turn those counts into a graphic. Compare it with the [six examples](skills/year-graphics/references/designs.md) or try the [offline viewer](skills/year-graphics/assets/year.html). |
+| [Video proof](skills/video-proof/SKILL.md) | Capture an actual interface walkthrough, check each result, and turn it into a readable, timing-verified demo. |
 
 ## Two views of the same year
 
