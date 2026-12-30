@@ -8,6 +8,8 @@ I write a skill when I find myself asking for the same kind of care twice. If I�
 
 Some of these skills may already work with other agents. My goal is to make the whole collection work with any agent.
 
+By [Gleb Kalinin](https://glebkalinin.com/) · [Work with me](https://glebkalinin.com/#consulting) · [Buy me a coffee](https://ko-fi.com/kalinin)
+
 ## Skills
 
 | Skill | Try it |
@@ -70,7 +72,8 @@ See the [contribution guide](CONTRIBUTING.md) and [data handling notes](SECURITY
 ## More from Gleb
 
 - [Gleb Kalinin](https://glebkalinin.com) — workshops and writing
-- [Claude Skills](https://github.com/glebis/claude-skills) — workflows for Claude Code
+- [Humane Agentic Design](https://github.com/glebis/humane-agentic-design) — design skills for people and agents
+- [Agentic Research Toolkit](https://github.com/glebis/agentic-research-toolkit) — evidence and research workflows
 - [Astra Visualisation Workshop](https://github.com/glebis/astra-visualisation-workshop) — the full year-in-review exercise
 
 [GitHub Sponsors](https://github.com/sponsors/glebis) · [Ko-fi](https://ko-fi.com/kalinin)
