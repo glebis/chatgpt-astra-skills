@@ -66,6 +66,55 @@ baseline for comparison. Skip the board unless the user wants exploration.
 - State the idea in one sentence that predicts a visible choice. Replace
   adjectives like “premium” with a decision about space, scale or material.
 
+## Run the purpose-and-removal pass
+
+Before sourcing or making a new treatment, state what the reader came to
+understand or do and what would make it easier. Start with the simplest
+credible proof: real copy, readable typography, spacing and no imagery.
+If this already works, stop. A single plain treatment is a valid result;
+do not require a reference board, extra directions or a generator for it.
+
+For each proposed element, say what it does, what the reader would lose
+without it, and how to check the difference. Compare on the same content
+with and without the element. Keep it only if it helps reading, explains
+evidence, or serves an explicitly wanted expressive purpose. Mood can be
+a real job, but it does not make an image evidence. A quiet photograph
+is optional; make sure it does not compete with type or reduce contrast.
+
+Default to one column. For continuous prose, start around 55–75 actual
+characters per line at comfortable body size, then inspect real lines in
+the intended font and language. This is a starting point, not a required
+minimum on phones. Fix overlong lines by narrowing the measure before
+adding columns. Use two only if the format benefits, each column is
+readable, and order is clear. On narrow screens and at zoom, preserve
+reading order, spacing and legibility without horizontal scrolling.
+
+Use `layout-rules` for hierarchy and layout defects and `walkthrough` to
+check the reading path with real content at narrow and wide sizes.
+Check measure, leading, headings, captions and text contrast directly.
+Use `nielsen-heuristics` for an interactive experience when useful, not
+as a typography score for a static page. If a skill is absent, do the
+applicable checks directly; distinguish inspected from unverified.
+Report briefly: what stayed, what went, and why. Do not invent a benefit.
+
+### Set the level of visual restraint
+
+Accept `minimalism: strict | balanced | expressive` in the brief, or the
+same intention in plain language. Default to **balanced** without asking;
+inherit an established visual system unless the user asks to change it.
+
+- **Strict:** typography and space first. Include only illustrations, charts,
+  photos or controls that carry meaning or serve the task. No decorative layer.
+- **Balanced:** the same plain baseline, with one optional expressive device
+  per composition, such as a quiet background photograph. Keep it only if
+  the removal comparison shows a useful contribution.
+- **Expressive:** allow layered treatments or a collage when requested or
+  justified. Give each layer a distinct job and keep one clear focal point.
+
+This sets the budget for decoration, not for information. Never trade away
+essential content, evidence, labels or controls, or relax readability checks.
+Do not render extra variants just to demonstrate the setting.
+
 ## Decide what the photograph needs to do
 
 For photo-led briefs, start with the image's job: portrait, documentary evidence, product detail, quiet background or texture, or experiment. Use the optional photo-direction skill for a shortlist, brief, crop or treatment. The shared board is the selection checkpoint; do not make a second board unless the photography needs its own decision.
